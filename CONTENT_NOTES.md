@@ -7,4 +7,4 @@ This repository presents selected optical-bench, instrument-integration and mode
 - PCB resonator geometry is based on Sasaki et al. as attributed in the detailed page. Literature topology is not claimed as original invention.
 - Raw experimental captures, full manufacturing Gerbers, complete chip layouts, native commercial-solver files, lab configuration and old repository history are omitted.
 - Implementation source is retained privately. This public portfolio presents methods, selected results and workflows; it is not a complete reproducibility archive.
-- No new open-source license is assigned. The selected material is shared as a technical portfolio; detailed original research archives are not included.
+- No open-source license is assigned. All rights are reserved, including against use for AI or machine-learning training; see LICENSE. The selected material is shared as a technical portfolio; detailed original research archives are not included.

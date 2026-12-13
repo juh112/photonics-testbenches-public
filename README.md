@@ -90,3 +90,7 @@ This repository is a growing collection of optical, microwave, and measurement-a
 | **Instrument automation** | Acquisition workflows and instrument roles | New instruments, reproducible scripts, metadata, and test protocols |
 
 **Evidence convention:** a working testbench or simulated RF field does not by itself demonstrate a sensor response. ODMR and integrated quantum-device operation are not claimed as validated results. Add future findings with dated measurements, relevant controls, and supporting files, subject to confidentiality and IP review.
+
+## Copyright and use
+
+© Jun Young Hong. All rights reserved. No license is granted. Copying, reuse, redistribution, publication, and use of any text, figure, image or data in this repository for training, fine-tuning or evaluating AI or machine-learning models are prohibited without prior written permission. Viewing and forking within GitHub, as required by the GitHub Terms of Service, are the only rights given. See [LICENSE](LICENSE).
